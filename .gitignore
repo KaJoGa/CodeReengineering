@@ -1,0 +1,7 @@
+~$*.docx
+*.tmp
+*.class
+target/
+bin/
+.idea/
+*.iml
